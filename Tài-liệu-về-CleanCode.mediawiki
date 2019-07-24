@@ -1,9 +1,15 @@
-Tài nguyên hay về Clean Code
 
-1/ https://techtalk.vn/clean-code-ma-sach-va-con-duong-tro-thanh-better-developer.html https://techtalk.vn/clean-code-ma-sach-va-con-duong-tro-thanh-better-developer-p2.html Chia se ve cleancode
+1/ Chia sẻ về CleanCode: 
+https://techtalk.vn/clean-code-ma-sach-va-con-duong-tro-thanh-better-developer.html 
 
-2/ https://techtalk.vn/hoc-cach-viet-code-sach-dep.html - hoc cach viet code sach
+2/ Clean code – mã sạch và con đường trở thành better developer: 
+https://techtalk.vn/clean-code-ma-sach-va-con-duong-tro-thanh-better-developer-p2.html 
 
-3/ https://techtalk.vn/toi-uu-hoa-code-voi-10-linting-tool-cho-css-va-javascript.html - linting tôl cho css va javascript, giup toi uu hoa code
+2/ Học cách viết code sạch: 
+https://techtalk.vn/hoc-cach-viet-code-sach-dep.html
 
-4/ https://viblo.asia/p/clean-code-l0rvmx0QGyqA - tai sao can phai cleancode
+3/ Tối ưu hóa Code với 10 Linting Tool cho CSS và JavaScript: 
+https://techtalk.vn/toi-uu-hoa-code-voi-10-linting-tool-cho-css-va-javascript.html
+
+4/ Clean code là gì? 
+https://viblo.asia/p/clean-code-l0rvmx0QGyqA
